@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "packorderlab",
+  "version": "1.0.0",
+  "name": "PackOrderLab",
+  "environment": "client",
+  "authors": [
+    "PlutoClient"
+  ],
+  "license": "MIT",
+  "description": "Inspect Minecraft Java resource pack ZIPs in game. Reorder packs, trace asset collisions and export a report without extracting textures.",
+  "contact": {
+    "sources": "https://github.com/PlutoClient/PackOrderLab",
+    "issues": "https://github.com/PlutoClient/PackOrderLab/issues"
+  },
+  "entrypoints": {
+    "client": [
+      "dev.plutoclient.packorderlab.Client"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": ">=0.116.5",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
